@@ -1,0 +1,15 @@
+# Copy this file to `local.yaml` (gitignored) on EACH machine and edit the
+# paths to match that machine. Code and shared configs reference these via
+# src/utils/paths.py — never hardcode a path in code or in shared configs.
+
+# Mac (dev/debug on a tiny local subset, if any)
+# data_root: "/Users/ahmedkhaled/data/mri_subset"
+
+# Server (full dataset)
+data_root: "/path/on/server/to/dataset"
+
+# Where run outputs land (logs, configs-used, lightweight artifacts)
+output_root: "./experiments"
+
+# Optional: number of dataloader workers — tune per machine
+num_workers: 4

@@ -1,0 +1,21 @@
+# Core
+torch>=2.2
+torchvision>=0.17
+numpy
+pyyaml
+
+# Medical imaging I/O
+nibabel
+monai
+
+# Config / reproducibility (Stage 1)
+hydra-core
+
+# Experiment tracking (Stage 2 — uncomment when ready)
+# mlflow
+
+# Data/model versioning (Stage 3 — uncomment when ready)
+# dvc
+
+# Dev
+pytest

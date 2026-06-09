@@ -1,0 +1,35 @@
+# Machine-specific config (each machine keeps its own copy)
+configs/local.yaml
+
+# Data & model artifacts — never commit these, data lives on the server
+data/
+*.nii
+*.nii.gz
+*.dcm
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npz
+
+# Experiment tracking / run outputs
+mlruns/
+wandb/
+experiments/*/
+!experiments/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
